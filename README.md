@@ -41,3 +41,7 @@ Then paste your API key, paste a wallet address, pick the chain and period, and 
   from the controls at the top.
 - Holdings load after the page renders and poll while the balance cache warms up.
 - The calendar starts on the most recent month; use the arrows to page back and forth.
+
+## More from CabalSpy
+
+[Docs](https://docs.cabalspy.xyz) · [SDKs](https://docs.cabalspy.xyz/sdks) · [Deployer API](https://docs.cabalspy.xyz/deployer-profile) with 380,000+ token deployer wallets · [Webhooks](https://docs.cabalspy.xyz/webhooks) · [MCP server](https://docs.cabalspy.xyz/mcp-server) · [CabalSpy ID](https://docs.cabalspy.xyz/cabalspy-id/overview)
